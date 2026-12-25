@@ -139,11 +139,3 @@ preview.html        # prévia do painel (dados FICTÍCIOS) p/ abrir no PC
 - **IP↔MAC** usa a tabela de leases do DHCP; em casos de corrida (aparelho que
   consulta DNS antes do lease aparecer) o MAC pode sair como `(resolvendo)` por um
   instante.
-
-## Checklist ético antes de ligar
-
-- [ ] A rede está num ambiente **fechado** (não é um ponto público real).
-- [ ] O SSID **não imita** nenhuma rede/empresa existente.
-- [ ] Todos que vão conectar **sabem e concordam** (ou são aparelhos seus).
-- [ ] Ninguém vai usar **serviços pessoais reais** (banco, e-mail) na demo.
-- [ ] Ao terminar, você vai **desligar** o AP.
